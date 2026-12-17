@@ -1,0 +1,32 @@
+.welcome{
+	background-color: f0f4ff;
+	text-align: center;
+	padding: 60px 30px;
+	margin-top: 30px;
+}
+.welcome-title{
+	color: #2b3a67;
+	font-size: 40px;
+	font-family: sans-serif, helvetica, callibri;
+	margin-bottom: 10px;
+}
+.welcome-subtitle{
+	color: #444;
+	font-family: arial-black;
+	font-weight: bold;
+	font-size: 15px;
+	margin-bottom: 30px;
+}
+.welcome-btn{
+	color: #ffffff;
+	font-family: times new roman;
+	background-color: 2869cc;
+	padding: 10px 20px;
+	font-size: 16px;
+	text-decoration: none;
+	font-weight: bold;
+	border-radius: 7px;
+}
+.welcome-btn:hover{
+	background-color: #2b3a67;
+}
